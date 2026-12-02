@@ -118,6 +118,18 @@ src/
 - `src/ui/UIManager.ts` 是 UI 门面：实例化并挂载队友的 `StartMenu` / `PauseMenu` / `ResultPanel` / `HUD`，监听它们发出的 `resumeRequest` / `restartRequest` / `mainMenuRequest` 并转发给 `Game`。
 - 队友组件和样式保持独立（`src/ui/*.ts`、`src/styles/ui.css`），`UIManager` 只负责组合、显隐和补充计时/Toast/进度条等外围状态。
 
+## Contributors
+
+下表按小组《分工.md》归纳各成员的工作范围。合并前请每位成员确认描述符合自己实际完成的工作；如有差异，应据实修订。
+
+| 成员 | 负责内容 |
+|---|---|
+| 朱恩正（A） | 工程架构与公共接口、相机/输入/交互、游戏状态与电台占领、敌人 AI，以及工程整合。 |
+| 熊政豪（B） | 地图与关卡数据、小队移动和战斗、伤害结算，以及队员布娃娃接入。 |
+| 刘璗琳（C） | 角色模型与资源加载、地雷探测和排除、布娃娃基础组件及队友救援。 |
+| 吕圣浩（D） | 游戏演示脚本与 Demo 模式、演示流程及项目视频相关工作。 |
+| 万俊聪（E） | 菜单、HUD 与结算界面、音效接入、演示入口及项目说明文档。 |
+
 ---
 
 ## 素材、来源与署名（Assets / Sources / Attribution / AI Assistance）
